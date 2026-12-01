@@ -1,9 +1,21 @@
 {
-  "updatedAt": "2026-11-30T21:37:46.413Z",
+  "updatedAt": "2026-12-01T21:37:35.117Z",
   "bigMoves": [
     {
-      "ticker": "GOOG",
-      "changePct": 7.1
+      "ticker": "AMD",
+      "changePct": 8.4
+    },
+    {
+      "ticker": "SMCI",
+      "changePct": 7.76
+    },
+    {
+      "ticker": "AVGO",
+      "changePct": 5.41
+    },
+    {
+      "ticker": "SOXX",
+      "changePct": 5.04
     }
   ]
 }
