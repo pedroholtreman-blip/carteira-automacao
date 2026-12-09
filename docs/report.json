@@ -1,9 +1,13 @@
 {
-  "updatedAt": "2026-12-08T21:37:38.228Z",
+  "updatedAt": "2026-12-09T21:37:35.969Z",
   "bigMoves": [
     {
-      "ticker": "TTD",
-      "changePct": 8.17
+      "ticker": "SMCI",
+      "changePct": 6.85
+    },
+    {
+      "ticker": "ADBE",
+      "changePct": -5.66
     }
   ]
 }
