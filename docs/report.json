@@ -1,33 +1,21 @@
 {
-  "updatedAt": "2026-12-10T21:37:39.505Z",
+  "updatedAt": "2026-12-11T21:37:38.908Z",
   "bigMoves": [
     {
-      "ticker": "URI",
-      "changePct": -10.24
-    },
-    {
-      "ticker": "AMD",
-      "changePct": -6.94
-    },
-    {
-      "ticker": "TTD",
-      "changePct": -6.5
-    },
-    {
-      "ticker": "SMCI",
-      "changePct": -6.28
-    },
-    {
-      "ticker": "NVDA",
-      "changePct": -5.46
-    },
-    {
       "ticker": "SHOP",
-      "changePct": -5.11
+      "changePct": 10.31
     },
     {
-      "ticker": "SOXX",
-      "changePct": -5.02
+      "ticker": "AVGO",
+      "changePct": 8.72
+    },
+    {
+      "ticker": "META",
+      "changePct": 5.85
+    },
+    {
+      "ticker": "SE",
+      "changePct": 5.5
     }
   ]
 }
