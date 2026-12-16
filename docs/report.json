@@ -1,4 +1,17 @@
 {
-  "updatedAt": "2026-12-15T21:37:47.946Z",
-  "bigMoves": []
+  "updatedAt": "2026-12-16T21:37:37.309Z",
+  "bigMoves": [
+    {
+      "ticker": "AMD",
+      "changePct": 9.3
+    },
+    {
+      "ticker": "SOXX",
+      "changePct": 6.57
+    },
+    {
+      "ticker": "TMO",
+      "changePct": 5.4
+    }
+  ]
 }
