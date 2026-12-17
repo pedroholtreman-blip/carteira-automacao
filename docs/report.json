@@ -1,17 +1,25 @@
 {
-  "updatedAt": "2026-12-16T21:37:37.309Z",
+  "updatedAt": "2026-12-17T21:37:36.490Z",
   "bigMoves": [
     {
+      "ticker": "NVDA",
+      "changePct": 11.75
+    },
+    {
       "ticker": "AMD",
-      "changePct": 9.3
+      "changePct": 11.6
     },
     {
       "ticker": "SOXX",
-      "changePct": 6.57
+      "changePct": 8.73
     },
     {
-      "ticker": "TMO",
-      "changePct": 5.4
+      "ticker": "AVGO",
+      "changePct": 7.87
+    },
+    {
+      "ticker": "GOOG",
+      "changePct": 5.09
     }
   ]
 }
