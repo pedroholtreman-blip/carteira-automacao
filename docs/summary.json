@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T21:37:36.164Z",
-  "totalToday": 6613481.65,
-  "changeValue": 163777.72,
-  "changePct": 2.54,
+  "updatedAt": "2026-12-18T21:37:41.713Z",
+  "totalToday": 6701852.99,
+  "changeValue": 84634.78,
+  "changePct": 1.28,
   "currency": "EUR",
-  "totalTodayFormatted": "€6 613 481,65",
-  "changeValueFormatted": "+€163 777,72",
-  "changePctFormatted": "+2,54%"
+  "totalTodayFormatted": "€6 701 852,99",
+  "changeValueFormatted": "+€84 634,78",
+  "changePctFormatted": "+1,28%"
 }
